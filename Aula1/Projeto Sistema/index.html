@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Status</title>
+</head>
+<body>
+  <header>
+    <h1>Sistema do Personagem</h1>
+    <nav>
+      <ul>
+        <li><a href="#status">Status</a></li>
+        <li><a href="#skills">Soft-Skills</a></li>
+        <li><a href="#cadastro">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="status">
+      <h2>Status Inicial</h2>
+      <p>Este é o painel de atributos do personagem.</p>
+
+      <h3>Atributos</h3>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Atributo</th>
+            <th>Valor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Nível</td><td id="nivel">1</td></tr>
+          <tr><td>Força</td><td>10</td></tr>
+          <tr><td>Agilidade</td><td>8</td></tr>
+          <tr><td>Inteligência</td><td>12</td></tr>
+          <tr><td>Vitalidade</td><td>15</td></tr>
+        </tbody>
+      </table>
+      <button onclick="upar()">Upar Nível</button>
+    </section>
+
+    <section id="cadastro">
+      <h2>Cadastro de Personagem</h2>
+      <form action="#" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome"><br><br>
+
+        <label for="classe">Classe:</label>
+        <select id="classe">
+          <optgroup label="Combate - Tank">
+            <option value="guardiao">Guardião</option>
+            <option value="berserker">Berserker</option>
+            <option value="paladino">Paladino</option>
+          </optgroup>
+          <optgroup label="Combate - DPS">
+            <option value="espadachim">Espadachim</option>
+            <option value="lanceiro">Lanceiro</option>
+            <option value="destruidor">Destruidor</option>
+          </optgroup>
+          <optgroup label="Combate - Assassino">
+            <option value="ninja">Ninja</option>
+            <option value="veneficus">Veneficus</option>
+            <option value="sombrio">Sombrio</option>
+          </optgroup>
+          <optgroup label="Combate - Mago">
+            <option value="elementalista">Elementalista</option>
+            <option value="necromante">Necromante</option>
+            <option value="ilusionista">Ilusionista</option>
+          </optgroup>
+          <optgroup label="Combate - Arqueiro">
+            <option value="sniper">Sniper</option>
+            <option value="cacador">Caçador</option>
+            <option value="batedor">Batedor</option>
+          </optgroup>
+          <optgroup label="Suporte - Curandeiro">
+            <option value="sacerdote">Sacerdote</option>
+            <option value="druida">Druida</option>
+            <option value="alquimista">Alquimista</option>
+          </optgroup>
+          <optgroup label="Suporte - Buffer">
+            <option value="bardo">Bardo</option>
+            <option value="encantador">Encantador</option>
+            <option value="totemista">Totemista</option>
+          </optgroup>
+          <optgroup label="Suporte - Controlador">
+            <option value="invocador">Invocador</option>
+            <option value="geomante">Geomante</option>
+            <option value="psiquico">Psíquico</option>
+          </optgroup>
+        </select><br><br>
+
+        <label for="rank">Rank:</label>
+        <select id="rank">
+          <option value="E">Rank E</option>
+          <option value="D" disabled>Rank D</option>
+          <option value="C" disabled>Rank C</option>
+          <option value="B" disabled>Rank B</option>
+          <option value="A" disabled>Rank A</option>
+          <option value="S" disabled>Rank S</option>
+          <option value="Nacional" disabled>Rank Nacional</option>
+        </select><br><br>
+
+        <label for="descricao">Descrição:</label><br>
+        <input type="text" name="descricao" id="descricao"><br><br>
+
+        <button type="submit">Salvar</button>
+        <button type="reset">Refazer</button>
+      </form>
+    </section>
+  </main>
+
+  <aside>
+    <h4>Informações Extras</h4>
+    <p>Use este espaço para dicas, notícias ou mensagens rápidas.</p>
+  </aside>
+
+  <footer>
+    <h5>&copy; 2026 Sistema de Personagem</h5>
+    <h6>Todos os direitos reservados</h6>
+  </footer>
+</body>
+</html>
